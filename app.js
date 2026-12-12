@@ -34,3 +34,4 @@ $('live-stop').onclick=()=>{if(liveRecognition){liveRecognition.stop();$('live-s
 document.addEventListener('visibilitychange',()=>{if(document.hidden&&liveRecognition)liveRecognition.stop()});
 $('save-live-note').onclick=()=>{let body=$('live-transcript').value.trim();if(!body){alert('Start live notes or enter a transcript first.');return}if(liveRecognition){alert('Stop live transcription before saving.');return}let title=$('live-title').value.trim()||`Live class notes · ${new Date().toLocaleDateString()}`;notes.push({subject:$('live-subject').value,chapter:$('live-chapter').value.trim(),title,body,time:'00:00:00',url:'',complete:false,language:$('live-language').value==='hi-IN'?'Hindi':'English'});persist();render();$('live-transcript').value='';$('live-title').value='';$('live-chapter').value='';liveFinal='';$('live-status').textContent='Transcript saved to My Notes on this device.'};
 render();
+

@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101827"><meta name="description" content="SMART STUDY NOTES sign-in page preview"><title>Sign in · SMART STUDY NOTES</title><link rel="stylesheet" href="styles.css">
+</head>
+<body class="auth-body">
+<main class="auth-shell">
+  <a class="auth-brand" href="index.html"><span class="brand-icon">✦</span><span><b>SMART STUDY</b><small>NOTES</small></span></a>
+  <div class="auth-layout">
+    <section class="auth-welcome"><span class="pill">LEARN · REVISE · GROW</span><h1>Your learning journey, all in one place.</h1><p>Save class notes, organize subjects, and keep your study progress together.</p><div class="auth-tags"><span>BTech · BCA · BA</span><span>NEET · JEE · SSC</span><span>Hindi · English</span></div></section>
+    <section class="auth-card" aria-labelledby="auth-title"><span class="preview-badge">LOGIN PAGE PREVIEW</span><h2 id="auth-title">Welcome back</h2><p class="auth-subtitle">Sign in to continue to your study space.</p><div class="auth-notice" role="status">Account sign-in is not connected yet. This page does not send or save passwords.</div><form id="login-form"><label for="email">Email address</label><input id="email" type="email" autocomplete="username" placeholder="student@example.com" required><label for="password">Password</label><div class="password-wrap"><input id="password" type="password" autocomplete="current-password" placeholder="Enter your password" required><button class="show-password" type="button" id="toggle-password" aria-label="Show password">Show</button></div><label class="remember-row"><input type="checkbox" disabled> Remember me <span>Available with accounts</span></label><button class="primary auth-submit" type="submit">Sign in</button><p id="login-status" class="hint" aria-live="polite"></p></form><p class="signup-copy">New to SMART STUDY NOTES? <span>Account creation will be available later.</span></p><a class="back-link" href="index.html">← Back to study space</a></section>
+  </div>
+  <footer class="auth-footer">SMART STUDY NOTES <span>Free study tools for every learning path.</span></footer>
+</main>
+<script>
+const form=document.getElementById('login-form');form.addEventListener('submit',event=>{event.preventDefault();document.getElementById('login-status').textContent='Sign-in is not active yet. No credentials were sent or saved.';form.reset()});
+document.getElementById('toggle-password').addEventListener('click',event=>{const field=document.getElementById('password'),visible=field.type==='password';field.type=visible?'text':'password';event.currentTarget.textContent=visible?'Hide':'Show';event.currentTarget.setAttribute('aria-label',visible?'Hide password':'Show password')});
+</script>
+</body></html>

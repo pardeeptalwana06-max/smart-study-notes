@@ -15,12 +15,12 @@ Open `index.html` in a modern browser. Data is stored in that browser's `localSt
 - YouTube timestamp links for exact topic navigation
 - Import timestamped `.srt`, `.vtt`, or `.txt` transcripts in the browser
 - Optional live speech transcription in Hindi or English in supported browsers; the student starts/stops it and saves the transcript as a note
-- Optional local screen/window/tab share preview during a class session
+- Optional local screen/window/tab share during a class session, with on-demand English/Hindi OCR that appends recognized slide text to the live transcript
 - Sign-in page preview; authentication is not connected and passwords are never submitted or stored
 - Build a recap and basic practice MCQs from saved notes locally
 - Notes accept English, Hindi, Hinglish, and other Unicode text
 
-The live speech feature relies on the browser's speech recognition provider. Audio may be sent to that provider, browser support varies, and microphone access starts only after the student presses Start. It transcribes one selected language per session; it does not translate or create AI summaries. Screen sharing only previews the selected screen/window/tab in the page; screen OCR, analysis, recording, and note generation from screen content are not implemented. Screen sharing starts only after the student chooses a source in the browser picker. Use recording/sharing only where permitted. The course and exam subject lists are broad starter suggestions, not official or exhaustive syllabi. Exam patterns and state/university requirements vary. The recap and MCQ helpers are simple local note-based tools, not generative AI or fact checking. Imported files and saved notes stay in local browser storage.
+The live speech feature relies on the browser's speech recognition provider. Audio may be sent to that provider, browser support varies, and microphone access starts only after the student presses Start. It transcribes one selected language per session; it does not translate or create AI summaries. Screen sharing stays in the browser. On-demand OCR uses the open-source Tesseract.js library and loads its code and language data from jsDelivr on first use; screen frames are processed in-browser and OCR text is only saved if the student saves the transcript. It is not continuous capture or generative AI. Screen sharing starts only after the student chooses a source in the browser picker. Use recording/sharing only where permitted. The course and exam subject lists are broad starter suggestions, not official or exhaustive syllabi. Exam patterns and state/university requirements vary. The recap and MCQ helpers are simple local note-based tools, not generative AI or fact checking. Imported files and saved notes stay in local browser storage.
 
 ## Current limits and next steps
 
@@ -35,3 +35,4 @@ The live speech feature relies on the browser's speech recognition provider. Aud
 Upload `index.html`, `login.html`, `styles.css`, `app.js`, and `README.md` to a repository, then enable GitHub Pages from its Settings. This static site does not require a paid host. The login page is only a UI preview; secure accounts need a backend/authentication service before sign-in can be activated.
 
 Do not commit passwords, API keys, private student data, or copyrighted lesson files.
+
